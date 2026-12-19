@@ -18,7 +18,7 @@
   </a>
 </h3>
 
-## 🚀 [Spacewave][spacewave]
+## [Spacewave][spacewave]
 
 **Self-host anything in the browser.** Local-first apps with optional cloud
 sync, built on the Aperture Robotics stack.
@@ -35,14 +35,14 @@ sync, built on the Aperture Robotics stack.
 [spacewave]: https://spacewave.app
 [spacewave-code]: https://github.com/s4wave/spacewave
 
-## 🏗️ Projects
+## Projects
 
 Spacewave is built on the App Stack below. Get started building your own
 application on the stack with [the project template]!
 
 [the project template]: https://github.com/aperturerobotics/template
 
-### 🧱 App Stack
+### App Stack
 
 - [**ControllerBus**][controllerbus] - Dynamically configurable communicating control loops
 - [**Bifrost**][bifrost] - Cross-platform networking engine with pluggable transports
@@ -66,7 +66,7 @@ distribution or application in lightweight containers on embedded hardware.
 [SkiffOS]: https://github.com/skiffos/skiffos
 [Buildroot]: https://buildroot.org
 
-### 🪶 Lightweight Protobuf
+### Lightweight Protobuf
 
 These are lightweight reflection-free code-generation based implementations of
 Protobuf designed to optimize binary size and performance, especially for
@@ -89,7 +89,7 @@ base proto2 and proto3 spec including RPCs to simplify the implementation.
 [protobuf-es]: https://github.com/bufbuild/protobuf-es
 [protobuf-go]: https://github.com/protocolbuffers/protobuf-go
 
-### 🔌 QuickJS WASI Reactor
+### QuickJS WASI Reactor
 
 Run [QuickJS-NG] JavaScript engine in Go and TypeScript using the WASI reactor model for re-entrant execution:
 
@@ -102,7 +102,7 @@ Run [QuickJS-NG] JavaScript engine in Go and TypeScript using the WASI reactor m
 [quickjs]: https://github.com/paralin/quickjs
 [go-quickjs-wasi]: https://github.com/paralin/go-quickjs-wasi
 
-### 📚 Libraries
+### Libraries
 
 Common Go/TypeScript libraries:
 
@@ -134,7 +134,7 @@ Lightweight / modified forks of other libraries:
 [util]: https://github.com/aperturerobotics/util
 [common]: https://github.com/aperturerobotics/common
 
-## 🙋 Support
+## Support
 
 Please open a [GitHub issue][github-issue] or [email us] with any questions.
 
@@ -144,7 +144,7 @@ Or feel free to reach out on [Discord][discord].
 [discord]: https://discord.gg/KJutMESRsT
 [email us]: mailto:hello@aperture.us
 
-## 📜 License
+## License
 
 Most projects are licensed MIT/Apache-2.0.
 
