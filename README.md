@@ -23,11 +23,11 @@
 **Self-host anything in the browser.** Local-first apps with optional cloud
 sync, built on the Aperture Robotics stack.
 
-- **Local-first & encrypted**: Work offline in your browser without an account or a server, with storage, sync, and collaboration end-to-end encrypted by default
-- **Peer-to-peer sync & multiplayer**: Sync directly between devices over WebRTC, WebSocket, LAN, or relay, and invite people into a Space to work together live
-- **One stack across platforms**: Run Go natively on desktops and servers, and compile the same Go code to TypeScript with [GoScript][goscript] for browser workers
-- **Pluggable storage & plugins**: Keep data in your browser, on your own machines, or in any backend you choose, and extend a Space with plugins built in Go, TypeScript, and React
-- **Formally verified core**: TLA+ models and Lean 4 proofs check the storage, sync, and sharing protocols
+- **Local-first & private**: Work offline without an account or server, end-to-end encrypted
+- **Peer-to-peer sync**: Sync directly over WebRTC, WebSocket, LAN, or relay and collaborate live
+- **Portable**: Run Go natively on desktops and servers, and compile to TypeScript with [GoScript][goscript]
+- **Pluggable**: Keep data in your browser, server, or any cloud, and extend Spaces with plugins
+- **Formally verified**: TLA+ models and Lean 4 proofs check the storage, sync, and sharing protocols
 
 [**Get started with Spacewave →**][spacewave]
 [**Grab your copy of the code →**][spacewave-code]
