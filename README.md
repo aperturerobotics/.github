@@ -20,17 +20,18 @@
 
 ## [Spacewave][spacewave]
 
-**Self-host anything in the browser.** Local-first apps with optional cloud
-sync, built on the Aperture Robotics stack.
+Spacewave is a private place for your files, notes and apps. Open it in your
+browser and start right away, with no account and no server to set up.
 
-- **Local-first & private**: Work offline without an account or server, end-to-end encrypted
-- **Peer-to-peer sync**: Sync directly over WebRTC, WebSocket, LAN, or relay and collaborate live
-- **Portable**: Run Go natively on desktops and servers, and compile to TypeScript with [GoScript][goscript]
-- **Pluggable**: Keep data in your browser, server, or any cloud, and extend Spaces with plugins
-- **Formally verified**: TLA+ models and Lean 4 proofs check the storage, sync, and sharing protocols
+- **Yours**: Your data stays on your devices, or wherever you choose to keep it
+- **Private**: Everything is end-to-end encrypted
+- **Works offline**: Keep working without an internet connection
+- **In sync**: Your devices connect directly to each other to stay up to date
+- **Better together**: Invite people to a Space and work on it together, live
+- **Free and open source**: Add paid cloud storage only if you want it
 
-[**Get started with Spacewave →**][spacewave]
-[**Grab your copy of the code →**][spacewave-code]
+[**Open Spacewave →**][spacewave]
+[**View the source code →**][spacewave-code]
 
 [spacewave]: https://spacewave.app
 [spacewave-code]: https://github.com/s4wave/spacewave
