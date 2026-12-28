@@ -103,6 +103,20 @@ script exits.
 [go-quickjs-wasi-reactor]: https://github.com/aperturerobotics/go-quickjs-wasi-reactor
 [js-quickjs-wasi-reactor]: https://github.com/aperturerobotics/js-quickjs-wasi-reactor
 
+### Blood
+
+Libraries for the [Blood] programming language:
+
+- [**blood-webrtc**][blood-webrtc] - WebRTC data channels and media, ported from [Pion]
+- [**blood-crypto**][blood-crypto] - Cryptography and TLS bindings to libsodium, rustls, BoringSSL, OpenSSL, and Web Crypto
+- [**blood-cli**][blood-cli] - Build command-line apps with nested commands, typed flags, and shell completion
+
+[Blood]: https://blood-lang.org
+[Pion]: https://github.com/pion/webrtc
+[blood-webrtc]: https://github.com/s4wave/blood-webrtc
+[blood-crypto]: https://github.com/s4wave/blood-crypto
+[blood-cli]: https://github.com/aperturerobotics/blood-cli
+
 ### Libraries
 
 Common Go/TypeScript libraries:
